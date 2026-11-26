@@ -1,1 +1,1 @@
-# Prueba_sincronizar_gitea
+# Nueva migración usando IDE de Gitea.
